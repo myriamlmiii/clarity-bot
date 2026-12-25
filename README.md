@@ -37,20 +37,21 @@ That’s why I built **ClarityBot** — a tool that simplifies dense, technical 
 
 ---
 
-# Clone repo
+## Run locally
+
+```bash
 git clone https://github.com/myriamlmiii/clarity-bot.git
 cd clarity-bot
-
-# Install dependencies
 npm install
+```
 
-# Add API keys to .env.local
+Create `.env.local` in the project root. The [simplification API](pages/api/simplify.js) reads the OpenRouter key on the server.
+
+```dotenv
 OPENROUTER_API_KEY=your_key_here
-HF_API_KEY=your_key_here
+```
 
-# Run locally
-npm run dev
-
+Start the development server with `npm run dev`, then open [localhost:3000](http://localhost:3000). Try the same passage at two reading levels and compare the results.
 
 ## 🚀 Roadmap
 - 🌍 Add support for multiple languages  
