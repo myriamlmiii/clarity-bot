@@ -1,5 +1,9 @@
 # ClarityBot 🤖 – Simplify Dense Text with AI
 
+**[Run the interactive demo ↗](https://myriamlmiii.github.io/myriamlmiii/#clarity)** · [Experiment index](https://github.com/myriamlmiii/myriamlmiii/blob/main/PROJECTS.md)
+
+What changes when you explain a technical idea to a beginner? A local phrase dictionary replaces jargon and counts the edits. The original application routes requests through an API. This example sends nothing to an external model.
+
 Have you ever read something so complicated you wondered if it was written by a time-traveling alien physicist?  
 That’s why I built **ClarityBot** — a tool that simplifies dense, technical text into clearer language without dumbing it down.
 
